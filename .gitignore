@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────
+# GreenPulse — Root .gitignore
+# ─────────────────────────────────────────────
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local

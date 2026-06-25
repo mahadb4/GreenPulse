@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "GreenPulse",
+    "slug": "green-pulse",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app-icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F7F2"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "GreenPulse needs access to your photo library to upload eco-action photos for AI verification.",
+          "cameraPermission": "GreenPulse needs camera access to capture your eco-actions for reward verification."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "GreenPulse needs camera access to capture your eco-actions for reward verification."
+        }
+      ]
+    ],
+    "scheme": "greenpulse",
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app-icon.png",
+        "backgroundColor": "#CEFBDE"
+      },
+      "googleServicesFile": "./android/app/google-services.json",
+      "package": "com.greenpulse.app"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "googleServicesFile": "./ios/GreenPulse/GoogleService-Info.plist",
+      "bundleIdentifier": "com.greenpulse.app"
+    }
+  }
+}
